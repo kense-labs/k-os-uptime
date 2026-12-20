@@ -1,6 +1,6 @@
 # k-os-uptime
 
-K1080 · 系统运行时长 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1080 · 系统运行时长 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 系统运行时长计算器，基于启动单调读数与当前单调读数计算运行秒数并分解为天/时/分/秒，拒绝时钟倒退。
 
@@ -11,7 +11,7 @@ K1080 · 系统运行时长 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import os_uptime;`：
 
 ```sh
-k add kense-labs/k-os-uptime --version "^0.1.0"
+k add kense-labs/k-os-uptime --version "^0.1.1"
 k lock
 k audit
 ```
