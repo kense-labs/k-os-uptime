@@ -11,5 +11,7 @@ fn main() {
     let reg = os_uptime::uptime(true, 200, 100);
     assert(!reg.ok && reg.rc == 2);
     assert(os_uptime::uptime_diagnostic(reg.rc) == "clock regression or negative boot timestamp");
+    let e1 = os_uptime::uptime(false, 0, 100);
+    assert(!e1.ok && e1.rc == 1);
     print("E2E OK");
 }
