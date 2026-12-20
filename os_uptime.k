@@ -1,7 +1,7 @@
 namespace os_uptime;
 
 import std;
-import .internal.core;
+import .internal.os_uptime_core;
 
 struct UptimeInfo {
     ok:         bool = false,
@@ -27,7 +27,7 @@ fn uptime(clock_ok: bool, boot_sec: i64, now_sec: i64) -> UptimeInfo {
         return UptimeInfo { ok: false, rc: 2, .. };
     }
     let elapsed = now_sec - boot_sec;
-    let d = core::decompose_days(elapsed);
+    let d = os_uptime_core::decompose_days(elapsed);
     let rem1 = elapsed % 86400;
     let h = rem1 / 3600;
     let rem2 = rem1 % 3600;

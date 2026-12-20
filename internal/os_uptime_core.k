@@ -1,4 +1,4 @@
-namespace core;
+namespace os_uptime_core;
 
 import std;
 
