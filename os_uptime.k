@@ -13,13 +13,13 @@ struct UptimeInfo {
     seconds:    i64  = 0,
 }
 
-fn uptime_diagnostic(rc: i64) -> const u8[:] {
+inline fn uptime_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "monotonic uptime clock unavailable"; }
     return "clock regression or negative boot timestamp";
 }
 
-fn uptime(clock_ok: bool, boot_sec: i64, now_sec: i64) -> UptimeInfo {
+inline fn uptime(clock_ok: bool, boot_sec: i64, now_sec: i64) -> UptimeInfo {
     if !clock_ok {
         return UptimeInfo { ok: false, rc: 1, .. };
     }
